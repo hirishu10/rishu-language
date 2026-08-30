@@ -1,0 +1,8 @@
+say "Hello from Rishu!"
+
+let x = 10
+let y = 20
+
+say x + y
+
+say "this is test"
